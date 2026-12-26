@@ -1,0 +1,25 @@
+/* Page-specific styles: menu toolbar, checkout, auth, orders. */
+.toolbar { display: grid; gap: 1rem; margin-bottom: 1.5rem; }
+.toolbar-row { display: flex; gap: .75rem; flex-wrap: wrap; align-items: center; }
+.search-box { position: relative; flex: 1; min-width: 220px; }
+.search-box .icon { position: absolute; left: .8rem; top: 50%; transform: translateY(-50%); color: var(--muted); }
+.search-box input { padding-left: 2.5rem; }
+.toolbar select { width: auto; }
+.feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; }
+.feature-card .icon-wrap { width: 52px; height: 52px; border-radius: 16px; display: grid; place-items: center; background: var(--surface-2); color: var(--primary); margin-bottom: .8rem; }
+.auth-wrap { max-width: 460px; margin: 2.5rem auto; }
+.demo-box { background: var(--surface-2); border: 1px dashed var(--primary-2); border-radius: 12px; padding: 1rem; margin-top: 1rem; }
+.demo-box .btn { margin: .25rem .25rem 0 0; }
+.payment-options { display: grid; grid-template-columns: repeat(3, 1fr); gap: .75rem; }
+.payment-option { border: 1px solid var(--border); border-radius: 12px; padding: .9rem; text-align: center; cursor: pointer; font-weight: 700; background: var(--surface); }
+.payment-option input { width: auto; margin-right: .4rem; }
+.payment-option:has(input:checked) { border-color: var(--primary); background: var(--surface-2); }
+.order-card { display: grid; gap: .8rem; }
+.order-head { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; align-items: center; }
+.order-lines { color: var(--muted); font-size: .94rem; }
+.reservation-card { display: grid; gap: .5rem; }
+.kv { display: flex; gap: 1.5rem; flex-wrap: wrap; color: var(--muted); font-size: .94rem; }
+.kv strong { color: var(--text); }
+.rating-input { display: flex; gap: .3rem; }
+.rating-input button { border: 0; background: none; cursor: pointer; color: var(--border); padding: .2rem; }
+.rating-input button.on { color: #f59e0b; }
